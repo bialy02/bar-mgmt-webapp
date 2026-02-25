@@ -1,0 +1,28 @@
+# Zależności Maven
+target/
+
+# Node modules i build frontendu
+frontend/node/
+frontend/node_modules/
+frontend/dist/
+
+# Zbudowane zasoby statyczne (generowane przez Vite/Maven)
+src/main/resources/static/assets/
+src/main/resources/static/index.html
+
+# Zmienne środowiskowe
+.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logi
+*.log
+logs/
+

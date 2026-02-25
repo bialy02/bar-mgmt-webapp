@@ -1,33 +1,94 @@
-HELP.md
+# ─── Maven ────────────────────────────────────────────────────────────────────
 target/
-.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# ─── Node / NPM ───────────────────────────────────────────────────────────────
+frontend/node/
+frontend/node_modules/
+frontend/dist/
+node/
+node_modules/
 
-### IntelliJ IDEA ###
-.idea
-*.iws
+# ─── Vite build output (generowany przez Maven/Vite do static) ────────────────
+src/main/resources/static/assets/
+src/main/resources/static/index.html
+
+# ─── IDE — IntelliJ IDEA ──────────────────────────────────────────────────────
+.idea/
 *.iml
 *.ipr
+*.iws
+out/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
+# ─── IDE — VS Code ────────────────────────────────────────────────────────────
 .vscode/
+*.code-workspace
+
+# ─── IDE — Eclipse ────────────────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+.factorypath
+
+# ─── IDE — NetBeans ───────────────────────────────────────────────────────────
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ─── System operacyjny ────────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.nfs*
+
+# ─── Zmienne środowiskowe (NIGDY nie commituj!) ───────────────────────────────
+.env
+!.env.example
+
+# ─── Logi ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+spring.log
+
+# ─── Pliki tymczasowe ─────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.orig
+*.rej
+
+# ─── Docker (lokalne override'y) ──────────────────────────────────────────────
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ─── Certyfikaty SSL / klucze ─────────────────────────────────────────────────
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+
+# ─── Pliki konfiguracyjne Spring z sekretami (jeśli tworzysz lokalnie) ────────
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
+
